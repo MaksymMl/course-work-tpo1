@@ -1,0 +1,9 @@
+inf/
+
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+.env
